@@ -1,0 +1,8 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-image: url(plant.jpg);
+    position: fixed;
+    bottom: 0;
+    right: 0;
+}
